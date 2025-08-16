@@ -1,0 +1,2 @@
+# Flattery
+A framework for 
